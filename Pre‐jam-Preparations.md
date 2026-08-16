@@ -11,6 +11,8 @@ https://docs.google.com/spreadsheets/d/1rsynssRZhkos_ED8fXMshqsRQKQd7gIQljQqGrtO
 
 * Unreal Engine 5.8.1 (This can be downloaded via the Epic Launcher)
 
+* If you want to get familiar with Unreal Engine, I would highly recommend checking out their official learning resources -> https://dev.epicgames.com/community/unreal-engine/learning
+
 * Everything by Void Tools -> https://www.voidtools.com/ (This is a super handy tool to have, will allow you to search through files super quickly)
 
 * An itch.io account (This will allow me to add you as a contributor on the official game page)
