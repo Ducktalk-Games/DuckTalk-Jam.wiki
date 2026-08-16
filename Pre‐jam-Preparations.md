@@ -15,6 +15,8 @@ https://docs.google.com/spreadsheets/d/1rsynssRZhkos_ED8fXMshqsRQKQd7gIQljQqGrtO
 
 * An itch.io account (This will allow me to add you as a contributor on the official game page)
 
+* We'll be using Excalidraw for our brainstorming -> https://excalidraw.com/
+
 If you are using Blender
 
 * Please use the Blender for Unreal Engine addon to export models -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/
