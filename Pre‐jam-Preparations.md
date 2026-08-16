@@ -19,5 +19,7 @@ https://docs.google.com/spreadsheets/d/1rsynssRZhkos_ED8fXMshqsRQKQd7gIQljQqGrtO
 
 If you are using Blender
 
+* We'll be using Blender 5.2.0 LTS
+
 * Please use the Blender for Unreal Engine addon to export models -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/
 Would recommend exporting a simple model at least once from the addon in an empty Unreal Engine scene pre-jam if you're planning to do any 3D on this project. The wiki can be found here -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki (You'll be okay just reading the quick starts)
