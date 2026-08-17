@@ -1,17 +1,17 @@
-Management
---
+## Management
+
 Tom - Project Lead
 
-Narrative
---
+## Narrative
+
 Alex - Writer / Narrative Designer
 
-Programming
---
+## Programming
+
 Hack - Lead Programmer
 
-2D
---
+## 2D
+
 Cat - Illustrator / Graphics / Concept Art / 3D Animation
 
 Fifi - Concept Art
@@ -20,8 +20,8 @@ Maylea - Concept Art
 
 Door - Illustrator
 
-3D
---
+## 3D
+
 Michael - Art Director
 
 Riley - 3D Artist
@@ -40,8 +40,8 @@ Ewwgine - 3D Artist / Rigger
 
 Goop - 3D Generalist
 
-Sound / Music
---
+## Sound / Music
+
 James - Sound Designer
 
 Livio - Composer
