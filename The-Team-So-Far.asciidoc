@@ -1,0 +1,49 @@
+Management
+--
+Tom - Project Lead
+
+Narrative
+--
+Alex - Writer / Narrative Designer
+
+Programming
+--
+Hack - Lead Programmer
+
+2D
+--
+Cat - Illustrator / Graphics / Concept Art / 3D Animation
+
+Fifi - Concept Art
+
+Maylea - Concept Art
+
+Door - Illustrator
+
+3D
+--
+Michael - Art Director
+
+Riley - 3D Artist
+
+Harry - 3D Artist
+
+Daniel - 3D Artist
+
+Taylore - 3D Artist
+
+Hira - 3D Artist
+
+Fraser - 3D Artist / Video Editor / Compositor
+
+Ewwgine - 3D Artist / Rigger
+
+Goop - 3D Generalist
+
+Sound / Music
+--
+James - Sound Designer
+
+Livio - Composer
+
+Joseph - Composer
