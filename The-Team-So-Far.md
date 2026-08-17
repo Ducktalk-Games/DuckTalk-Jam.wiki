@@ -12,9 +12,9 @@ Hack - Lead Programmer
 
 ## 2D
 
-Cat - Illustrator / Graphics / Concept Art / 3D Animation
+Cat - Illustrator / Graphics / Concept Artist / 3D Animation
 
-Fifi - Concept Art
+Fifi - Concept Artist / Illustrator
 
 Maylea - Concept Artist / Illustrator
 
