@@ -1,6 +1,6 @@
 ## Management
 
-Tom - Project Lead
+Tom - Project Lead / Programmer / 3D Artist
 
 ## Narrative
 
