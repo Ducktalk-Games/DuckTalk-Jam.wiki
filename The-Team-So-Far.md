@@ -16,9 +16,9 @@ Cat - Illustrator / Graphics / Concept Art / 3D Animation
 
 Fifi - Concept Art
 
-Maylea - Concept Art
+Maylea - Concept Artist / Illustrator
 
-Door - Illustrator
+Door - Concept Artist / Illustrator
 
 ## 3D
 
