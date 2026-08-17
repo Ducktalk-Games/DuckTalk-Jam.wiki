@@ -24,7 +24,7 @@ Door - Concept Artist / Illustrator
 
 Michael - Art Director
 
-Riley - 3D Artist
+Riley - Technical Artist
 
 Harry - 3D Artist
 
