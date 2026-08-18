@@ -1,3 +1,3 @@
 # Art
 ## Art Resources
-https://github.com/Ducktalk-Games/DuckTalk-Jam/wiki/Art
+[Art](https://github.com/Ducktalk-Games/DuckTalk-Jam/wiki/Art)
