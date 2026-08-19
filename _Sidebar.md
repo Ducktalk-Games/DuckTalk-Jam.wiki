@@ -18,6 +18,6 @@
 
 # Programming
 
-* [Project Architecture](https://github.com/Ducktalk-Games/DuckTalk-Jam/wiki/Project-Architecture)
+# [Project Architecture](https://github.com/Ducktalk-Games/DuckTalk-Jam/wiki/Project-Architecture)
 
 ***
