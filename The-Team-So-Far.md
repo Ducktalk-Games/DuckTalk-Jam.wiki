@@ -18,7 +18,7 @@ Fifi - Concept Artist / Illustrator
 
 Maylea - Concept Artist / Illustrator
 
-Door - Concept Artist / Illustrator
+Isadora Pagani - Concept Artist / Illustrator
 
 ## 3D
 
